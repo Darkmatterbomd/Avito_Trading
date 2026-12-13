@@ -30,7 +30,7 @@
 Последняя ячейка выполняет весь расчёт. Если файлы лежат в другом месте, измените в ней пути:
 
 ```python
-MODEL_REPO = "ваш_логин/avito-price-ruroberta"
+MODEL_REPO = "darkmatterbomb/price-extractor-ruroberta"
 
 answer = make_answer(MODEL_REPO, "/content/test.csv", "/content/answer.csv")
 ```
